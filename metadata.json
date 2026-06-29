@@ -1,0 +1,6 @@
+{
+  "name": "SmartMeal Planner",
+  "description": "Generatore di piani alimentari personalizzati e liste della spesa intelligenti basati su preferenze, restrizioni e budget.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
